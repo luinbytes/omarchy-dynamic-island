@@ -202,3 +202,7 @@ Fixtures are for disposable sessions, not your normal desktop. Native checks mus
 Original plugin code is available under the [MIT license](LICENSE). Apple names identify design inspiration, not affiliation or endorsement. Runtime media artwork belongs to its respective owners and is not bundled with this plugin.
 
 Stock-session installation and removal QA and publication of the optional provider extensions remain outstanding. A passing CI run is not native UI acceptance.
+
+<p align="center">
+  <a href="https://luinbytes.dev"><img src=".github/luinbytes-88x31.gif" width="88" height="31" alt="luinbytes.dev"></a>
+</p>
